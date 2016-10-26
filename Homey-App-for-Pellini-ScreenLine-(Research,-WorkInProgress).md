@@ -7,6 +7,7 @@ For Documentation of the Remote:
 http://www.pellinishop.net/en/index.php?controller=attachment&id_attachment=12 
 
 The Remote transmits on 99 channels and one Group Channel (00) Up or Down for the ScreenLine blinds.
+
 ![Image of the Remote](https://cloud.githubusercontent.com/assets/12412734/19742607/1cc8380c-9bc6-11e6-8950-5e2d42e4c20c.png)
 
 Technical features
